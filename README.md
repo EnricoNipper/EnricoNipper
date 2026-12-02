@@ -2,7 +2,7 @@
 
 <p align="center">
   Desenvolvedor na <a href="https://github.com/pixforce-dev">Pixforce</a>, trabalhando numa plataforma de streaming de dados e visão computacional.<br>
-  No tempo livre, faço ferramentas em Rust para deixar o meu Linux do jeito que eu gosto.
+  No tempo livre, faço ferramentas para deixar o meu Linux do jeito que eu gosto.
 </p>
 
 <p align="center">
