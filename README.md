@@ -22,10 +22,6 @@
 
 Terminais com agentes de código organizados em **Canvas**, **Mosaico** ou **Colmeia**, com áreas de foco, worktrees git por andar, roles, fluxos e portais de navegador. Feito em Rust, com visual inspirado na Dynamic Island do iPhone.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/EnricoNipper/regente/HEAD/docs/screenshots/01-mosaico.png" alt="Regente no modo Mosaico" width="720" />
-</p>
-
 ### [Dynamic Island para Linux](https://github.com/EnricoNipper/dynamic-island)
 
 Uma ilha dinâmica no topo da tela para Wayland/COSMIC, com Google Meet, Google Chat, Slack, Spotify, agenda, tarefas, Pomodoro e status do Claude Code. Usa GTK3, wlr-layer-shell e uma WebView com animação de mola.
